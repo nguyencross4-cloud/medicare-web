@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b46">
+<title>MediCare | Project Access</title>
+<style>
+:root{--navy:#102b46;--blue:#176b9b;--cyan:#2ca6b5;--ink:#172b3a;--muted:#647789;--line:#dce6ed}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Inter,Arial,sans-serif;color:var(--ink);
+background:radial-gradient(circle at 15% 10%,#dff2f5 0,transparent 32%),linear-gradient(145deg,#f4f8fb,#eaf1f6);
+display:flex;align-items:center;justify-content:center;padding:24px}
+.wrap{width:min(100%,680px)}
+.brand{display:flex;align-items:center;gap:13px;margin-bottom:20px}
+.logo{width:48px;height:48px;border-radius:15px;background:var(--navy);color:white;display:grid;place-items:center;font-size:24px;box-shadow:0 8px 22px #102b4625}
+.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:2px;font-weight:700;margin-bottom:4px}
+.brand strong{font-size:18px;color:var(--navy);letter-spacing:.3px}
+.panel{background:#fff;border:1px solid #e0e9ef;border-radius:25px;padding:clamp(24px,5vw,42px);box-shadow:0 24px 70px #17334a14}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #d6e8ef;background:#f1f8fa;color:#176b83;border-radius:99px;padding:7px 12px;font-size:11px;font-weight:800;letter-spacing:1.1px}
+h1{font-size:clamp(30px,6vw,43px);line-height:1.1;color:var(--navy);margin:18px 0 10px;letter-spacing:-1.2px}
+.intro{font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 28px}
+.links{display:grid;gap:13px}
+.link{display:flex;align-items:center;gap:15px;padding:17px 18px;border:1px solid var(--line);border-radius:17px;text-decoration:none;color:inherit;transition:.2s;background:#fff}
+.link:hover{transform:translateY(-2px);border-color:#9bcbd5;box-shadow:0 10px 25px #17334a10}
+.symbol{width:46px;height:46px;flex:none;border-radius:14px;display:grid;place-items:center;font-size:22px;background:#edf5fa}
+.link:nth-child(2) .symbol{background:#e7f6f3}
+.meta{min-width:0;flex:1}
+.meta small{display:block;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:1.2px;margin-bottom:5px}
+.meta strong{display:block;font-size:16px;color:var(--navy)}
+.meta span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.arrow{font-size:22px;color:#78909f}
+.note{margin-top:20px;padding:13px 15px;border-radius:13px;background:#f6f9fb;color:#647789;font-size:12px;line-height:1.6}
+footer{text-align:center;color:#80909b;font-size:11px;margin-top:20px;letter-spacing:.4px}
+@media(max-width:430px){body{padding:16px}.link{padding:14px}.meta strong{font-size:14px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">
+    <div class="logo">✚</div>
+    <div><small>ACADEMIC PROJECT</small><strong>HCMUTE · MEDICARE</strong></div>
+  </div>
+  <section class="panel">
+    <div class="eyebrow">● PROJECT ACCESS PORTAL</div>
+    <h1>Explore our project</h1>
+    <p class="intro">Chọn một trong hai liên kết bên dưới để xem video giới thiệu hoặc truy cập hệ thống MediCare.</p>
+    <div class="links">
+      <a class="link" href="https://youtu.be/dQw4w9WgXcQ?si=G2PqK4BSYSZj9d0x" target="_blank" rel="noopener">
+        <div class="symbol">▶</div>
+        <div class="meta"><small>LINK 01 · VIDEO</small><strong>Video giới thiệu dự án</strong><span>Xem video trên YouTube</span></div>
+        <div class="arrow">↗</div>
+      </a>
+      <a class="link" href="./medicare.html">
+        <div class="symbol">✚</div>
+        <div class="meta"><small>LINK 02 · WEBSITE</small><strong>Hệ thống MediCare</strong><span>Mở trang quản lý lịch uống thuốc</span></div>
+        <div class="arrow">↗</div>
+      </a>
+    </div>
+    <div class="note">Gợi ý: Nếu mở trang này từ mã QR, hãy chọn liên kết phù hợp. Website MediCare cần được lưu cùng thư mục với trang truy cập này.</div>
+  </section>
+  <footer>HO CHI MINH CITY UNIVERSITY OF TECHNOLOGY AND EDUCATION · HCMUTE</footer>
+</main>
+</body>
+</html>
